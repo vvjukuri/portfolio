@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vikas Varma Jukuri | Portfolio</title>
+    <meta
+      name="description"
+      content="Minimal portfolio for Vikas Varma Jukuri, a software engineer focused on backend systems, data pipelines, and API integrations."
+    />
+    <meta name="theme-color" content="#f5f2eb" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#home">Vikas Varma Jukuri</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">☀︎</button>
+      </header>
+
+      <main id="home">
+        <section class="hero section">
+          <div class="hero-copy">
+            <p class="eyebrow">Software Engineer • Backend Systems • Data Pipelines</p>
+            <h1>Building reliable systems that turn messy data into dependable products.</h1>
+            <p class="hero-text">
+              I work at the intersection of backend engineering, API integration, and data workflows—shipping ETL pipelines, resilient integrations, and clean automation for modern SaaS and higher-ed platforms.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">Explore Projects</a>
+              <a class="btn btn-secondary" href="#contact">Connect</a>
+            </div>
+            <div class="hero-meta">
+              <span>vvjukuri@gmail.com</span>
+              <span>(925) 640-9566</span>
+              <span>github.com/vvjukuri</span>
+            </div>
+          </div>
+
+          <aside class="hero-card">
+            <h2>Highlights</h2>
+            <ul>
+              <li>2+ years of full-time software engineering experience</li>
+              <li>Production ETL and API integrations across SaaS and ERP platforms</li>
+              <li>MS in Computer Science with research in probabilistic data structures</li>
+            </ul>
+          </aside>
+        </section>
+
+        <section id="about" class="section">
+          <div class="section-heading">
+            <p class="eyebrow">About</p>
+            <h2>Focused on resilient engineering and thoughtful data design.</h2>
+          </div>
+          <p class="section-copy">
+            I’m a software engineer with a strong foundation in Python, SQL, backend APIs, and systems integration. My experience spans production data pipelines, GraphQL and REST integrations, cloud automation, and research-driven problem solving in memory-efficient data structures.
+          </p>
+        </section>
+
+        <section id="skills" class="section">
+          <div class="section-heading">
+            <p class="eyebrow">Skills</p>
+            <h2>Core strengths</h2>
+          </div>
+          <div class="chip-grid">
+            <span class="chip">Python</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">SQL</span>
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">FastAPI</span>
+            <span class="chip">REST & GraphQL</span>
+            <span class="chip">AWS</span>
+            <span class="chip">Azure</span>
+            <span class="chip">Docker</span>
+            <span class="chip">pytest</span>
+            <span class="chip">React</span>
+          </div>
+        </section>
+
+        <section id="projects" class="section">
+          <div class="section-heading">
+            <p class="eyebrow">Projects</p>
+            <h2>Selected work</h2>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-header">
+                <h3>Secure RAG</h3>
+                <a href="https://github.com/vvjukuri/secure-rag" target="_blank" rel="noreferrer">GitHub ↗</a>
+              </div>
+              <p>Built a retrieval-augmented generation system with layered prompt-injection defense and a FastAPI backend.</p>
+              <ul>
+                <li>Four-layer defense pipeline for query and ingestion scanning</li>
+                <li>Pluggable embedding, vector-store, and LLM interfaces</li>
+                <li>28-test adversarial suite plus Docker and GitHub Actions CI</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <h3>Cuckoo Filter</h3>
+                <a href="https://github.com/vvjukuri/cuckoo-filter" target="_blank" rel="noreferrer">GitHub ↗</a>
+              </div>
+              <p>Implemented a probabilistic data structure with dynamic bucket partitioning for high-volume insertions.</p>
+              <ul>
+                <li>Automatic bucket expansion without deletion</li>
+                <li>Stress-tested on 100K+ transactions</li>
+                <li>Achieved sub-linear average-case lookup performance</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <h3>Enrollment Data Pipeline</h3>
+                <a href="https://github.com/vvjukuri/enrollment-data-pipeline" target="_blank" rel="noreferrer">GitHub ↗</a>
+              </div>
+              <p>Designed an ETL pipeline with validation, structured error handling, and operational logging.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="experience" class="section">
+          <div class="section-heading">
+            <p class="eyebrow">Experience</p>
+            <h2>Recent roles</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-card">
+              <div class="timeline-header">
+                <h3>Software Engineer</h3>
+                <span>Norwich University • Sep 2025 – Present</span>
+              </div>
+              <ul>
+                <li>Cut check-processing time by 82% on 10K+ batch runs through a parallelized ETL redesign.</li>
+                <li>Led data reconciliation between CourseDog, Banner, and related systems using SQL and GraphQL.</li>
+                <li>Owned access-governance migration work across 50+ roles and 85+ applications with Azure Entra ID.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-header">
+                <h3>Software Developer</h3>
+                <span>TCS • Jul 2024 – Jun 2025</span>
+              </div>
+              <ul>
+                <li>Built a student check-in/check-out kiosk system with a React frontend and Python backend.</li>
+                <li>Designed REST APIs with authentication, validation, and comprehensive testing.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-header">
+                <h3>Graduate Research Assistant</h3>
+                <span>Old Dominion University • Dec 2022 – May 2024</span>
+              </div>
+              <ul>
+                <li>Implemented a probabilistic Cuckoo Filter with dynamic bucket expansion.</li>
+                <li>Built analytics dashboards and taught introductory Unix programming to 200+ students.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-heading">
+            <p class="eyebrow">Education</p>
+            <h2>Academic background</h2>
+          </div>
+          <div class="edu-card">
+            <h3>M.S. Computer Science</h3>
+            <p>Old Dominion University • Aug 2022 – May 2024</p>
+            <p>Thesis: Probabilistic data structures and dynamic bucket expansion for memory-constrained systems.</p>
+          </div>
+          <div class="edu-card">
+            <h3>B.Tech Information Technology</h3>
+            <p>JNTUH, India • Aug 2017 – Jul 2021</p>
+          </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+          <div class="contact-card">
+            <div>
+              <p class="eyebrow">Contact</p>
+              <h2>Let’s connect.</h2>
+              <p>Open to backend engineering, data platform, integrations, and product-minded engineering roles.</p>
+            </div>
+
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="mailto:vvjukuri@gmail.com?subject=Portfolio%20Inquiry">Email directly</a>
+              <button id="copyEmail" class="btn btn-secondary" type="button">Copy email</button>
+              <a class="btn btn-secondary" href="https://github.com/vvjukuri" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+
+            <form id="contactForm" class="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+              <input type="text" name="name" placeholder="Your name" required />
+              <input type="email" name="email" placeholder="Your email" required />
+              <textarea name="message" rows="4" placeholder="Tell me about the role or project" required></textarea>
+              <button class="btn btn-primary" type="submit">Send message</button>
+            </form>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
